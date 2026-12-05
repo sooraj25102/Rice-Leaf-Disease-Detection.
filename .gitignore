@@ -1,0 +1,30 @@
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Dataset (not stored in the repository) ----
+Dataset/
+*.zip
+
+# ---- Generated model files (re-created by running the notebook) ----
+# Remove the next two lines if you want to commit the trained model (about 10 MB).
+*.keras
+*.h5
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Notebook/

@@ -30,6 +30,7 @@ The test set is very small (one image = 4.2 percentage points), so differences o
 ## Dataset
 
 - 119 JPG images: Bacterial leaf blight 40, Brown spot 40, Leaf smut 39 (the project brief expected 120).
+- **Source:** provided by the internship organisation for this project; not redistributed here.
 - The dataset is **not included in this repository**. Place it in `Dataset/Data/` so that the three class folders (or the three class `.zip` files) are inside it:
 
 ```
